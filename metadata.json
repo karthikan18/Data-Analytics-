@@ -1,0 +1,5 @@
+{
+  "name": "CineMetrics: MovieLens Analysis",
+  "description": "A comprehensive movie ratings analysis dashboard using the MovieLens dataset, featuring interactive visualizations and data insights.",
+  "requestFramePermissions": []
+}
